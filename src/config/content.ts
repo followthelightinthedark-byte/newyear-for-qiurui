@@ -1,7 +1,7 @@
 export const cardContent = {
-  documentTitle: '给 xxx 的生日花信',
-  documentDescription: '一封为你封存的生日花信',
-  cover: 'xxx 亲启',
+  documentTitle: '给 李秋蕊 的元旦花信',
+  documentDescription: '一封为你封存的元旦花信',
+  cover: '李秋蕊 亲启',
   decorative: {
     innerMark: 'A LETTER FOR YOU',
     waxMonogram: '花',
@@ -12,20 +12,20 @@ export const cardContent = {
     keyboard: '按 Enter 或空格键也可以开启',
   },
   letter: {
-    salutation: 'xxx：',
-    birthday: '生日快乐。',
+    salutation: '李秋蕊：',
+    birthday: '元旦快乐。',
     wishes: [
-      '愿你在新的一岁里，',
-      '仍然拥有认真感受生活的勇气，',
-      '遇见值得期待的人和事，',
-      '也一直保留属于自己的自由与快乐。',
+      '愿你在新的一年里，',
+      '保持自己的节奏，',
+      '慢慢来，',
+      '成为你真正想成为的人。',
     ],
-    signature: '—— xxxxx',
-    date: 'xxxx.xx.xx',
+    signature: '—— 原国耀',
+    date: '2026.12.31',
   },
   finale: {
-    title: '生日快乐',
-    wishes: ['愿你岁岁平安，', '天天开心。'],
+    title: '元旦快乐',
+    wishes: ['愿你平平安安，', '天天开心。'],
     footer: 'xxx · xxxx.xx.xx',
   },
   controls: {
