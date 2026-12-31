@@ -26,7 +26,7 @@ export const cardContent = {
   finale: {
     title: '元旦快乐',
     wishes: ['愿你平平安安，', '天天开心。'],
-    footer: 'xxx · xxxx.xx.xx',
+    footer: '元旦 · 2026.12.31',
   },
   controls: {
     continue: '翻至下一页',
